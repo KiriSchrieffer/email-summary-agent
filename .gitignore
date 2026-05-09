@@ -1,0 +1,32 @@
+# Local configuration and secrets
+config.yaml
+.env
+*.env
+config.local.yaml
+
+# Generated summaries and runtime output
+outputs/*
+!outputs/.gitkeep
+
+# Packaged applications and build artifacts
+dist/
+build/
+*.spec
+
+# Python cache and test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor and OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

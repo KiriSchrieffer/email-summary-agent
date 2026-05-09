@@ -1,0 +1,37 @@
+input:
+  mode: "local_eml"
+  test_folder: "test_emails"
+
+ui:
+  theme: "system"
+  language: "zh"
+
+email:
+  imap_host: "imap.gmail.com"
+  imap_port: 993
+  username: "your_email@example.com"
+  password_env_var: "EMAIL_APP_PASSWORD"
+  mailbox: "INBOX"
+  max_unread: 30
+
+llm:
+  endpoint: "http://localhost:8080/v1/chat/completions"
+  model: "Qwen3-4B-Instruct-2507-Q4_K_M"
+  temperature: 0.2
+  max_tokens: 6000
+  timeout_seconds: 120
+
+llm_server:
+  executable_path: "E:/llama.cpp/llama-server.exe"
+  model_path: "E:/llama.cpp/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  host: "127.0.0.1"
+  port: 8080
+  context_size: 8192
+
+summary:
+  language: "Chinese"
+  max_email_chars: 8000
+
+output:
+  folder: "outputs"
+  filename_prefix: "unread_email_summary"

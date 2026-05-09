@@ -1,0 +1,15 @@
+From: Billing Notice <billing@example.com>
+To: Tester <tester@example.com>
+Subject: Invoice notification
+Date: Fri, 08 May 2026 10:00:00 +0800
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html>
+  <body>
+    <h1>Invoice ready</h1>
+    <p>Your May invoice is ready for review.</p>
+    <p>No payment is due today.</p>
+  </body>
+</html>
